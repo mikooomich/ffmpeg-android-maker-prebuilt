@@ -1,0 +1,6 @@
+Build as of: 5f18a3163a2826d794efbf2f282050fadd8b4b0e
+https://github.com/Javernaut/ffmpeg-android-maker/commit/5f18a3163a2826d794efbf2f282050fadd8b4b0e
+
+NDKversion: 29.0.13599879
+
+Modifications: none

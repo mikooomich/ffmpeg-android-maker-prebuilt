@@ -48,24 +48,7 @@ EXTRA_LDFLAGS="-Wl,-z,max-page-size=16384 $DEP_LD_FLAGS"
   --enable-shared \
   --disable-static \
   --disable-vulkan \
-   --disable-encoders \
-  --disable-muxers \
-  --disable-protocols \
-  --enable-protocol=file \
-  --disable-filters  \
-  --disable-bsfs \
-  --disable-hwaccels \
-  --disable-devices \
-  --disable-debug \
-  --disable-postproc \
-  --disable-network \
-  --disable-parsers \
-  --disable-decoders \
-  --enable-decoder=aac*,alac,flac,opus,vorbis,pcm*,mp3* \
-  --enable-decoder=ac3,als,ape,atrac*,eac3,gsm*,mp1*,mp2*,mpc*,ra*,ralf,shorten,tak,tta,wavpack,wma*,dsd*,truehd,mjpeg \
-  --disable-demuxers \
-  --enable-demuxer=aac,flac,mp3,ogg,wav,avi,matroska,webm,mov,mp4,m4a \
-  --enable-demuxer=image2,ac3,aiff,ape,asf,au,flv,m4v,mpc*,pcm*,rm,shorten,tak,tta,wv,xwma,dsf,dts,truehd \
+  --enable-gpl \
   --pkg-config=${PKG_CONFIG_EXECUTABLE} \
   ${EXTRA_BUILD_CONFIGURATION_FLAGS} \
   $ADDITIONAL_COMPONENTS || exit 1

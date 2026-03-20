@@ -6,7 +6,7 @@ case $ANDROID_ABI in
     EXTRA_BUILD_CONFIGURATION_FLAGS="$EXTRA_BUILD_CONFIGURATION_FLAGS --disable-asm"
     ;;
   x86_64)
-    EXTRA_BUILD_CONFIGURATION_FLAGS="$EXTRA_BUILD_CONFIGURATION_FLAGS --x86asmexe=${FAM_YASM}"
+    EXTRA_BUILD_CONFIGURATION_FLAGS="$EXTRA_BUILD_CONFIGURATION_FLAGS --x86asmexe=${NASM_EXECUTABLE}"
     ;;
 esac
 
@@ -48,16 +48,18 @@ EXTRA_LDFLAGS="-Wl,-z,max-page-size=16384 $DEP_LD_FLAGS"
   --enable-shared \
   --disable-static \
   --disable-vulkan \
-   --disable-encoders \
+  --enable-gpl \
+  --enable-version3 \
+  --disable-encoders \
   --disable-muxers \
   --disable-protocols \
   --enable-protocol=file \
   --disable-filters  \
+  --enable-filter=abuffer,abuffer,abuffersink,loudnorm,ebur128,aformat,aresample \
   --disable-bsfs \
   --disable-hwaccels \
   --disable-devices \
   --disable-debug \
-  --disable-postproc \
   --disable-network \
   --disable-parsers \
   --disable-decoders \
